@@ -137,9 +137,9 @@ The project is being developed alongside my studies toward
 
 ## ☁️ AWS Certifications
 
+- **AWS Certified Solutions Architect – Associate**
 - **AWS Certified Cloud Practitioner**
 - **AWS re/Start Graduate**
-- Currently preparing for **AWS Certified Solutions Architect – Associate**
 
 ---
 
