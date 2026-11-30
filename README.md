@@ -130,7 +130,7 @@ Backend and cloud architecture project created to apply my knowledge of
 
 **Planned / In Development:** C# · ASP.NET Core · REST APIs · SQL · Docker · AWS
 
-The project is being developed alongside my studies toward
+The project is being developed alongside to apply the concepts from my
 <b>AWS Certified Solutions Architect – Associate</b>.
 
 ---
